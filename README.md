@@ -1,8 +1,25 @@
 # OpenLine Connect
 
-**Receiver-owned execution controls and verifiable outcomes for AI agents.** A local business controls which agent requests are allowed, saves exactly one fictional SQLite effect per permitted request, and signs decisions that another machine can audit. No real funds, provider credentials or external side effects.
+**Let an AI agent request a business action without giving the agent
+control over the business's authorization policy.**
 
-> **Developer Preview — Local Fictional Effects.** This is a local evaluation build, not production payment infrastructure or an approved ChatGPT directory plugin. SQLite-local effects only; see `docs/SECURITY.md`.
+OpenLine Connect lets the receiving business decide which exact action
+an agent may take, commit a permitted local record update once even
+when the request is replayed, and produce a signed decision history a
+different computer can audit. The runnable demo creates a grant, executes
+a local update, replays the request and verifies the outcome offline.
+
+Connect is the business-facing receiver in OpenLine. [Wallet](https://github.com/terryncew/openline-wallet)
+preserves owner-controlled authority; [Bureau](https://github.com/terryncew/openline-bureau)
+inspects consequence evidence; [Living Projects](https://github.com/terryncew/openline-living-projects)
+preserves accepted project work. These are complementary components,
+not a claim of a qualified integrated production deployment.
+
+**Developer preview:** fictional SQLite-local effects on a trusted
+host; no real funds, provider credentials, external side effects or
+approved ChatGPT directory plugin. See [security and limits](docs/SECURITY.md).
+
+[Run the demo](#one-command-fictional-smoke-test) · [Try the local MCP workflow](#four-commands)
 
 ## Four commands
 
